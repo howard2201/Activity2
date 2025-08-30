@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to top, #141618, #b0c0c7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      max-width: 1000px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-size: 2rem;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+
+<h1>Demon Slayer Poster Arc</h1>
+<div class="gallery">
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Final_Selection" target="_blank">
+    <img src="images/Arc1.jpg" alt="Final Selection">
+  </a>
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Mount_Natagumo" target="_blank">
+    <img src="images/Arc5.jpg" alt="Mount Natagumo">
+  </a>
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Mugen_Train_Arc" target="_blank">
+    <img src="images/Arc6.jpg" alt="Mugen Train">
+  </a>
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Entertainment_District_Arc" target="_blank">
+    <img src="images/Arc7.png" alt="Entertainment District">
+  </a>
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Swordsmith_Village" target="_blank">
+    <img src="images/Arc7.jpg" alt="Swordsmith Village">
+  </a>
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Hashira_Training_Arc" target="_blank">
+    <img src="images/Arc8.jpg" alt="Hashira Training">
+  </a>
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Infinity_Castle" target="_blank">
+    <img src="images/Arc9.jpg" alt="Infinity Castle">
+  </a>
+  <a href="https://kimetsu-no-yaiba.fandom.com/wiki/Sunrise_Countdown_Arc" target="_blank">
+    <img src="images/Arc10.jfif" alt="Sunrise Countdown">
+  </a>
+</div>
+  </div>
+
+</body>
+</html>
